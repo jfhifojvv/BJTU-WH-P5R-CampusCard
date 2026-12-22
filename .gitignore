@@ -1,0 +1,21 @@
+# Adobe Illustrator / Photoshop temporary & lock files
+~ai-*.tmp
+*.tmp
+*.bak
+~$*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editors & build caches
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+node_modules/
+dist/

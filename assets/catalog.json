@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "BJTU (Weihai) Sichuan-Chongqing Persona 5 Royal × EVA Campus Card",
+  "spec": {
+    "standard": "ISO/IEC 7810 ID-1 (CR80)",
+    "dpi": 600,
+    "canvasPx": {
+      "width": 2117,
+      "height": 1370
+    },
+    "bleedMm": 2.0,
+    "fullBleedMm": {
+      "width": 89.6,
+      "height": 57.98
+    },
+    "trimMm": {
+      "width": 85.6,
+      "height": 53.98,
+      "cornerRadiusMm": 3.18
+    },
+    "safeMarginMm": 3.0,
+    "note": "All asset PNGs share identical 2117x1370 coordinates; stack directly at (0, 0) in order."
+  },
+  "front": {
+    "slots": [
+      {
+        "id": "background",
+        "name": "底层背景",
+        "required": true,
+        "default": "bg_1to1_restored",
+        "options": [
+          {
+            "id": "bg_1to1_restored",
+            "label": "1:1 几何白束定版底图",
+            "file": "assets/front/core/L01_bg_merged_1to1.png"
+          },
+          {
+            "id": "bg_base_cleaned",
+            "label": "纯净整理底图（不含白束，可叠 L01b）",
+            "file": "assets/front/core/L01a_bg_base_cleaned.png"
+          },
+          {
+            "id": "bg_original",
+            "label": "早期原版底图",
+            "file": "assets/front/core/L01c_bg_original_alt.png"
+          }
+        ]
+      },
+      {
+        "id": "bg_beams",
+        "name": "底层独立白束层（可选叠加）",
+        "required": false,
+        "default": null,
+        "options": [
+          {
+            "id": "beams_1to1",
+            "label": "1:1 几何白色光束透明层",
+            "file": "assets/front/core/L01b_bg_white_beams_1to1.png"
+          }
+        ]
+      },
+      {
+        "id": "fixed_scene",
+        "name": "固定核心前景（红引导线 / 东风4 2327 机车 / 无脸工人 / 左上红条 / 三拆白校标）",
+        "required": true,
+        "layers": [
+          "assets/front/core/L02_lower_red_guideline.png",
+          "assets/front/core/L03_locomotive_df4_2327.png",
+          "assets/front/core/L04_workers_rope_rails.png",
+          "assets/front/core/L05_top_red_banner_and_stars.png",
+          "assets/front/core/L06a_emblem_round_white.png",
+          "assets/front/core/L06b_panda_emblem_white.png",
+          "assets/front/core/L06c_weihai_text_white.png"
+        ]
+      },
+      {
+        "id": "bubble",
+        "name": "对话框样式",
+        "required": true,
+        "default": "p3_jagged_hp",
+        "options": [
+          {
+            "id": "p3_jagged_hp",
+            "label": "定版 · 锯齿闪电原框（纯水平透视）",
+            "file": "assets/front/bubbles/bubble_01_p3_jagged_horiz_persp_default.png"
+          },
+          {
+            "id": "straight_inward_blk",
+            "label": "备选 · 直边向内收拢黑底框",
+            "file": "assets/front/bubbles/bubble_02_straight_inward_black.png"
+          },
+          {
+            "id": "straight_inward_wht",
+            "label": "备选 · 直边向内收拢白底框",
+            "file": "assets/front/bubbles/bubble_03_straight_inward_white.png"
+          }
+        ]
+      },
+      {
+        "id": "xiongqi",
+        "name": "「雄起！」字体（均已匹配纯水平透视）",
+        "required": true,
+        "default": "p5r_slash",
+        "options": [
+          {
+            "id": "p5r_slash",
+            "label": "定版 A · P5R 红影裂切",
+            "file": "assets/front/xiongqi/xiongqi_01_p5r_slash_default.png"
+          },
+          {
+            "id": "eva_serif",
+            "label": "定版 B · EVA 明朝白光",
+            "file": "assets/front/xiongqi/xiongqi_02_eva_serif_glow.png"
+          },
+          {
+            "id": "taiyang_white",
+            "label": "备选 C · 白墨重字狂草",
+            "file": "assets/front/xiongqi/xiongqi_03_taiyang_white_brush.png"
+          },
+          {
+            "id": "taiyang_crimson",
+            "label": "备选 D · 赤红重字狂草",
+            "file": "assets/front/xiongqi/xiongqi_04_taiyang_crimson_brush.png"
+          }
+        ]
+      },
+      {
+        "id": "bjtu",
+        "name": "BJTU 字标风格",
+        "required": true,
+        "default": "ultra_squat",
+        "options": [
+          {
+            "id": "ultra_squat",
+            "label": "定版 · 超宽扁重击体",
+            "file": "assets/front/bjtu/bjtu_01_ultra_squat_default.png"
+          },
+          {
+            "id": "v4_classic",
+            "label": "经典 V4 厚斜体",
+            "file": "assets/front/bjtu/bjtu_02_v4_classic.png"
+          },
+          {
+            "id": "p5r_fluid",
+            "label": "P5R 流线星芒体",
+            "file": "assets/front/bjtu/bjtu_03_p5r_fluid_stars.png"
+          },
+          {
+            "id": "boxJ",
+            "label": "预告信方框 B[J]TU",
+            "file": "assets/front/bjtu/bjtu_04_callingcard_boxJ.png"
+          },
+          {
+            "id": "ransom_card",
+            "label": "怪盗剪贴红 J 白 T",
+            "file": "assets/front/bjtu/bjtu_05_ransom_redJ_whiteT.png"
+          },
+          {
+            "id": "razor_sliced",
+            "label": "刀锋斜切同源体",
+            "file": "assets/front/bjtu/bjtu_06_razor_sliced.png"
+          },
+          {
+            "id": "persp_flare",
+            "label": "3D 透视拉张体",
+            "file": "assets/front/bjtu/bjtu_07_perspective_flare.png"
+          },
+          {
+            "id": "v4_leftshift",
+            "label": "经典 V4 左移位（配右侧 SC）",
+            "file": "assets/front/bjtu/bjtu_08_v4_leftshift_for_right_sc.png"
+          },
+          {
+            "id": "boxJ_leftshift",
+            "label": "B[J]TU 左移位（配右侧 SC）",
+            "file": "assets/front/bjtu/bjtu_09_boxJ_leftshift_for_right_sc.png"
+          }
+        ]
+      },
+      {
+        "id": "student_card",
+        "name": "STUDENT CARD 位置与风格",
+        "required": true,
+        "default": "below_horizontal",
+        "options": [
+          {
+            "id": "below_horizontal",
+            "label": "定版 · 下方横排粗体",
+            "file": "assets/front/student_card/sc_01_below_horizontal_default.png"
+          },
+          {
+            "id": "below_p3_tiles",
+            "label": "下方 P3 预告信拼贴牌",
+            "file": "assets/front/student_card/sc_02_below_p3_callingcard_tiles.png"
+          },
+          {
+            "id": "right_stacked",
+            "label": "右侧双行堆叠（配左移 BJTU）",
+            "file": "assets/front/student_card/sc_03_right_stacked_bold.png"
+          },
+          {
+            "id": "below_ribbon",
+            "label": "下方斜切黑白缎带",
+            "file": "assets/front/student_card/sc_04_below_p5r_angled_ribbon.png"
+          }
+        ]
+      }
+    ],
+    "guides": "assets/front/core/L11_guides_cr80_2mmbleed.png"
+  },
+  "back": {
+    "slots": [
+      {
+        "id": "bg_base",
+        "name": "暗黑同心环底图",
+        "required": true,
+        "default": "p7_dark_rings",
+        "options": [
+          {
+            "id": "p7_dark_rings",
+            "label": "p7 黑灰同心暗环",
+            "file": "assets/back/core/L01_bg_p7_dark_rings.png"
+          }
+        ]
+      },
+      {
+        "id": "bg_crimson_beams",
+        "name": "p3 陡斜纵向红束（含 p6 红星）",
+        "required": true,
+        "default": "p3_single",
+        "options": [
+          {
+            "id": "p3_single",
+            "label": "定版 · 单主束纵贯",
+            "file": "assets/back/core/L02_bg_p3_crimson_beams_v1.png"
+          },
+          {
+            "id": "p3_dual",
+            "label": "备选 · 双斜红刃",
+            "file": "assets/back/variants/bg_crimson_p3_dual_blades.png"
+          }
+        ]
+      },
+      {
+        "id": "landmark",
+        "name": "风格化威海校区地标",
+        "required": false,
+        "default": "monument_p5x",
+        "options": [
+          {
+            "id": "monument_p5x",
+            "label": "定版 · 柱间精净 P5X 暗黑红边五柱碑",
+            "file": "assets/back/core/L03_landmark_weihai_monument_p5x.png"
+          },
+          {
+            "id": "skyline_p5x",
+            "label": "备选 · 全景双翼教学楼天际线（右侧平滑淡出）",
+            "file": "assets/back/variants/landmark_weihai_skyline_full_p5x.png"
+          },
+          {
+            "id": "monument_p1",
+            "label": "备选 · p1 双色版画墨影五柱碑",
+            "file": "assets/back/variants/landmark_weihai_monument_p1_woodblock.png"
+          }
+        ]
+      },
+      {
+        "id": "header_left",
+        "name": "左上角 EVA 异形标题",
+        "required": true,
+        "default": "spear_centered",
+        "options": [
+          {
+            "id": "spear_centered",
+            "label": "定版 · 光学居中矛刃 EVA 标题",
+            "file": "assets/back/core/L04_header_eva_spear_centered.png"
+          },
+          {
+            "id": "fracture_b",
+            "label": "备选 · 剧场版阶梯裂口 EVA 标题",
+            "file": "assets/back/variants/header_eva_fracture_alt.png"
+          },
+          {
+            "id": "filmstrip_c",
+            "label": "备选 · 胶片齿孔红折带 EVA 标题",
+            "file": "assets/back/variants/header_eva_filmstrip_alt.png"
+          }
+        ]
+      },
+      {
+        "id": "logo_right",
+        "name": "右上角纯白校标（三拆分）",
+        "required": true,
+        "layers": [
+          "assets/back/core/L05a_emblem_round_white.png",
+          "assets/back/core/L05b_panda_emblem_white.png",
+          "assets/back/core/L05c_weihai_text_white.png"
+        ]
+      },
+      {
+        "id": "photo_cutin_group",
+        "name": "左侧照片切入框模块（可整体关闭切换为纯净威海地标版！）",
+        "required": false,
+        "toggleable": true,
+        "defaultEnabled": true,
+        "shadow": "assets/back/core/L06a_cutin_shadow.png",
+        "emptyAperture": "assets/back/core/L06b_cutin_dark_aperture.png",
+        "clippingMask": "assets/back/core/L07_cutin_clipping_mask.png",
+        "frameOverlay": "assets/back/core/L08_cutin_frame_atlus_sharp.png",
+        "eyeFlashIndependent": "assets/back/core/L09_vfx_eye_flash_independent.png",
+        "cutinRectPx": {
+          "x": 178,
+          "y": 588,
+          "width": 760,
+          "height": 469
+        }
+      },
+      {
+        "id": "info_plates",
+        "name": "右侧 3 行锐角信息牌（姓名 / 学号 / 类别）",
+        "required": true,
+        "default": "white_all",
+        "options": [
+          {
+            "id": "white_all",
+            "label": "定版 1 · 纯白黑框红影 + 红牌 EVA 栏标（推荐 · 适配黑色热敏印字）",
+            "layers": [
+              "assets/back/plates/white_plate_row1_name.png",
+              "assets/back/plates/white_tag_crimson_row1_name.png",
+              "assets/back/plates/white_plate_row2_id.png",
+              "assets/back/plates/white_tag_crimson_row2_id.png",
+              "assets/back/plates/white_plate_row3_type.png",
+              "assets/back/plates/white_tag_crimson_row3_type.png"
+            ]
+          },
+          {
+            "id": "black_all",
+            "label": "备选 2A · 纯黑粗白边红影 + 白牌 EVA 栏标（SNS 暗黑风）",
+            "layers": [
+              "assets/back/plates/black_plate_row1_name.png",
+              "assets/back/plates/black_tag_white_row1_name.png",
+              "assets/back/plates/black_plate_row2_id.png",
+              "assets/back/plates/black_tag_white_row2_id.png",
+              "assets/back/plates/black_plate_row3_type.png",
+              "assets/back/plates/black_tag_white_row3_type.png"
+            ]
+          },
+          {
+            "id": "p5_menu_mix",
+            "label": "备选 2B · P5R 选项菜单撞色（首行白底高亮 + 次行黑底白边）",
+            "layers": [
+              "assets/back/plates/white_plate_row1_name.png",
+              "assets/back/plates/white_tag_crimson_row1_name.png",
+              "assets/back/plates/black_plate_row2_id.png",
+              "assets/back/plates/black_tag_white_row2_id.png",
+              "assets/back/plates/black_plate_row3_type.png",
+              "assets/back/plates/black_tag_white_row3_type.png"
+            ]
+          }
+        ]
+      }
+    ],
+    "guides": "assets/back/core/L13_guides_cr80_2mmbleed.png"
+  }
+}
